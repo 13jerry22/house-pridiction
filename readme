@@ -1,0 +1,76 @@
+🏠 House Price Prediction using Machine Learning
+📌 Project Overview
+
+This project aims to predict house prices based on property features using regression models. Multiple machine learning algorithms were implemented and compared to identify the best-performing model.
+
+🎯 Objective
+
+To build predictive models that estimate housing prices using historical property data and identify key factors influencing property valuation.
+
+📊 Dataset Features
+
+Example features:
+
+Area (sq ft)
+
+Number of Bedrooms
+
+Number of Bathrooms
+
+Floors
+
+Location factors
+
+Age of property
+
+Target Variable:
+
+House Price (Continuous variable)
+
+🛠 Technologies Used
+
+Python
+
+NumPy
+
+Pandas
+
+Seaborn
+
+Matplotlib
+
+Scikit-learn
+
+🔍 Project Workflow
+
+Data Loading and Cleaning
+
+Exploratory Data Analysis (EDA)
+
+Correlation Analysis
+
+Feature Engineering
+
+Train-Test Split
+
+Model Training
+
+Model Evaluation
+
+Model Comparison
+
+🤖 Models Implemented
+
+Linear Regression
+
+Decision Tree Regressor
+
+Random Forest Regressor
+
+📈 Evaluation Metrics
+
+Mean Absolute Error (MAE)
+
+Root Mean Squared Error (RMSE)
+
+R² Score
